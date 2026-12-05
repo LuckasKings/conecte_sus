@@ -165,13 +165,13 @@
     }
   ],
   "politica_estado": {
-    "ultima_checagem_local": "2026-11-25 20:27:22",
+    "ultima_checagem_local": "2026-12-05 15:25:34",
     "cutoff_ultima_avaliacao": "2026/09",
     "novas_competencias_acumuladas": 0,
     "meta_competencias": 3,
     "novos_registros_acumulados": 0,
     "meta_registros": 3000000,
-    "dias_desde_retreino": 0,
+    "dias_desde_retreino": 10,
     "meta_dias": 30,
     "drift_detectado": false,
     "decisao_politica": "MONITORANDO_ESTAVEL",
